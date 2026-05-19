@@ -1,0 +1,7 @@
+TON_IoT/
+processed_data/
+.hermes/
+venv/
+AGENTS.md
+.vscode/
+eval/output/
