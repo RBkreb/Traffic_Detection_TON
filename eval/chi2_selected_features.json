@@ -1,0 +1,22 @@
+[
+  "src_port",
+  "dst_port",
+  "dns_qclass",
+  "dns_qtype",
+  "dns_rcode",
+  "dns_AA",
+  "dns_RD",
+  "dns_RA",
+  "dns_rejected",
+  "ssl_version",
+  "ssl_cipher",
+  "ssl_resumed",
+  "ssl_established",
+  "http_trans_depth",
+  "http_method",
+  "http_version",
+  "http_request_body_len",
+  "http_response_body_len",
+  "http_status_code",
+  "http_resp_mime_types"
+]
